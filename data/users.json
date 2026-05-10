@@ -1,4 +1,9 @@
 {
+  "123": {
+    "avatar": "Hamster",
+    "name": "123",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$nsk1maNS8I/w4HdKQr/hDw$f3Nck3zrdr90587uxRbQjM/yiPyklMw5iK0o9ZlI+Rg"
+  },
   "tony": {
     "avatar": "Owl",
     "name": "Tony Lee",
